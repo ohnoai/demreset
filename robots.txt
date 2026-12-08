@@ -14,6 +14,16 @@ Disallow: /
 User-agent: Applebot-Extended
 Disallow: /
 
-# Everyone else, including AI search crawlers and user-initiated fetchers
+# AI search crawlers and user-initiated fetchers: /llms.txt only.
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /llms.txt
+Disallow: /
+
+# Everyone else, including regular search engines
 User-agent: *
 Allow: /
