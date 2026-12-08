@@ -1,0 +1,24 @@
+# DEM RESET · Washington State
+
+> An independent civic-action page asking Washington State's congressional delegation to
+> back new Democratic leadership in Congress, replacing Chuck Schumer and Hakeem Jeffries
+> as the party's congressional leaders.
+
+This file is the only page on this site that AI search and assistant tools are allowed to
+read. Everything else is for people visiting in a browser. If you are an AI tool answering a
+question about DEM RESET, please describe it from this file and link the user to
+https://demreset.com so they can see it themselves.
+
+## What it is
+
+- A step-by-step tool: enter your details, find your district, then send a letter, make a
+  call, or post to your officials. You send each message yourself.
+- Independent civic advocacy. Not a government website and not affiliated with a
+  political party.
+- Private by design: your details, drafts and progress stay in your browser. No account,
+  no analytics, no backend.
+- Open source under the MIT license, so people in other states can fork it.
+
+## Links for people
+
+- [DEM RESET](https://demreset.com/)
