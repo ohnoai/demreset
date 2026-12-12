@@ -4,7 +4,7 @@ Democrats need a reset. Replace Chuck Schumer and Hakeem Jeffries as Democratic 
 
 Working people deserve leaders willing to defend public services and civil rights, challenge wealthy donors, and answer to the people they represent. DEM RESET helps Washington State residents make that demand directly to elected officials.
 
-[demreset.com](https://demreset.com) is the campaign's intended home. The domain is registered, but the site is not confirmed live yet. You can run it locally with the instructions below.
+The campaign is live at [demreset.com](https://demreset.com). You can also run it locally with the instructions below.
 
 ## Make your case
 
